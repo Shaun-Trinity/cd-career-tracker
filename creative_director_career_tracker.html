@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Director 6-Month Career Accelerator</title>
+
+    <!-- Mobile Web App / PWA Meta Tags -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="ATELIER CD">
+    <meta name="theme-color" content="#040F0F">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js for skill radar & progress -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0ffff',
+                            100: '#c9fbff',
+                            200: '#c2fcf7',
+                            400: '#85bdbf',
+                            500: '#57737a',
+                            600: '#425a60',
+                            900: '#0c2426',
+                        },
+                        darkBg: '#040F0F',
+                        darkCard: '#0D1A1A',
+                        darkBorder: '#1A2E2F',
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .glass-panel {
+            background: rgba(13, 26, 26, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(133, 189, 191, 0.15);
+        }
+        .cyan-gradient-text {
+            background: linear-gradient(135deg, #C9FBFF 0%, #C2FCF7 50%, #85BDBF 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* Custom scrollbars */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #040F0F;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1A2E2F;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #85BDBF;
+        }
+
+        /* Light Mode Styling Overrides */
+        html:not(.dark) body {
+            background-color: #F0F8F8 !important;
+            color: #040F0F !important;
+        }
+        html:not(.dark) aside {
+            background-color: #FFFFFF !important;
+            border-color: #C2FCF7 !important;
+        }
+        html:not(.dark) header {
+            background-color: rgba(255, 255, 255, 0.85) !important;
+            border-color: #C2FCF7 !important;
+        }
+        html:not(.dark) .glass-panel {
+            background: rgba(255, 255, 255, 0.85) !important;
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(87, 115, 122, 0.25) !important;
+            box-shadow: 0 10px 30px -5px rgba(4, 15, 15, 0.05);
+        }
+        html:not(.dark) .bg-gray-900,
+        html:not(.dark) .bg-gray-900\/90,
+        html:not(.dark) .bg-gray-900\/80,
+        html:not(.dark) .bg-gray-900\/70,
+        html:not(.dark) .bg-gray-900\/60,
+        html:not(.dark) .bg-gray-900\/50,
+        html:not(.dark) .bg-gray-900\/40 {
+            background-color: #F4FAFA !important;
+        }
+        html:not(.dark) .bg-gray-800,
+        html:not(.dark) .bg-gray-800\/80,
+        html:not(.dark) .bg-gray-800\/60,
+        html:not(.dark) .bg-gray-800\/50 {
+            background-color: #E2F2F2 !important;
+        }
+        html:not(.dark) .border-gray-800,
+        html:not(.dark) .border-gray-800\/50,
+        html:not(.dark) .border-gray-700,
+        html:not(.dark) .border-darkBorder {
+            border-color: #C2FCF7 !important;
+        }
+        html:not(.dark) .text-white {
+            color: #040F0F !important;
+        }
+        html:not(.dark) .text-gray-200,
+        html:not(.dark) .text-gray-300 {
+            color: #1A2E2F !important;
+        }
+        html:not(.dark) .text-gray-400 {
+            color: #57737A !important;
+        }
+        html:not(.dark) .text-brand-400 {
+            color: #38575E !important;
+        }
+        html:not(.dark) input[type="text"],
+        html:not(.dark) textarea,
+        html:not(.dark) select {
+            background-color: #FFFFFF !important;
+            color: #040F0F !important;
+            border-color: #85BDBF !important;
+        }
+        html:not(.dark) ::-webkit-scrollbar-track {
+            background: #F0F8F8;
+        }
+        html:not(.dark) ::-webkit-scrollbar-thumb {
+            background: #85BDBF;
+        }
+        html:not(.dark) .nav-item {
+            color: #57737A;
+        }
+        html:not(.dark) .nav-item.bg-brand-500\/10 {
+            background-color: rgba(87, 115, 122, 0.15) !important;
+            color: #040F0F !important;
+            border-color: #85BDBF !important;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="bg-darkBg text-gray-200 font-sans antialiased min-h-screen flex flex-col md:flex-row overflow-x-hidden">
+
+    <!-- Sidebar Navigation -->
+    <aside class="w-full md:w-64 bg-darkCard border-r border-darkBorder flex-shrink-0 flex flex-col justify-between z-20">
+        <div>
+            <!-- App Header -->
+            <div class="p-6 border-b border-darkBorder flex items-center justify-between md:block">
+                <div>
+                    <span class="text-xs font-semibold tracking-widest text-brand-500 uppercase">Career Roadmap</span>
+                    <h1 class="text-2xl font-serif font-bold text-white tracking-wide">ATELIER <span class="text-brand-500 font-sans text-xs align-top uppercase border border-brand-500/30 px-1.5 py-0.5 rounded ml-1">CD Hub</span></h1>
+                    <p class="text-xs text-gray-400 mt-1">SA Advertising & Fashion</p>
+                </div>
+                <button id="mobileMenuBtn" class="md:hidden text-gray-400 hover:text-white">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav id="sidebarNav" class="hidden md:block p-4 space-y-1">
+                <button onclick="switchTab('dashboard')" id="nav-dashboard" class="nav-item w-full flex items-center space-x-3 px-4 py-3 rounded-lg text-sm font-medium transition-colors bg-brand-500/10 text-brand-400 border border-brand-500/20">
+                    <i class="fa-solid fa-chart-line w-5"></i>
+                    <span>Dashboard & Progress</span>
+                </button>
+                <button onclick="switchTab('roadmap')" id="nav-roadmap" class="nav-item w-full flex items-center space-x-3 px-4 py-3 rounded-lg text-sm font-medium text-gray-400 hover:bg-gray-800 hover:text-white transition-colors">
+                    <i class="fa-solid fa-compass w-5"></i>
+                    <span>6-Month Roadmap</span>
+                </button>
+                <button onclick="switchTab('routine')" id="nav-routine" class="nav-item w-full flex items-center space-x-3 px-4 py-3 rounded-lg text-sm font-medium text-gray-400 hover:bg-gray-800 hover:text-white transition-colors">
+                    <i class="fa-solid fa-eye w-5"></i>
+                    <span>45-Min Daily Routine</span>
+                </button>
+                <button onclick="switchTab('skills')" id="nav-skills" class="nav-item w-full flex items-center space-x-3 px-4 py-3 rounded-lg text-sm font-medium text-gray-400 hover:bg-gray-800 hover:text-white transition-colors">
+                    <i class="fa-solid fa-sliders w-5"></i>
+                    <span>Skill Matrix & Grading</span>
+                </button>
+                <button onclick="switchTab('treatment')" id="nav-treatment" class="nav-item w-full flex items-center space-x-3 px-4 py-3 rounded-lg text-sm font-medium text-gray-400 hover:bg-gray-800 hover:text-white transition-colors">
+                    <i class="fa-solid fa-pen-nib w-5"></i>
+                    <span>Treatment Deck Sandbox</span>
+                </button>
+                <button onclick="switchTab('intel')" id="nav-intel" class="nav-item w-full flex items-center space-x-3 px-4 py-3 rounded-lg text-sm font-medium text-gray-400 hover:bg-gray-800 hover:text-white transition-colors">
+                    <i class="fa-solid fa-book-open w-5"></i>
+                    <span>SA Market Intel & Vault</span>
+                </button>
+            </nav>
+        </div>
+
+        <!-- Weekly Commitment Counter -->
+        <div class="p-4 border-t border-darkBorder hidden md:block">
+            <div class="bg-gray-900/80 p-3.5 rounded-xl border border-gray-800">
+                <div class="flex items-center justify-between text-xs mb-1.5">
+                    <span class="text-gray-400 font-medium"><i class="fa-regular fa-clock text-brand-400 mr-1"></i> Weekly Commitment</span>
+                    <span class="text-brand-200 font-semibold" id="weeklyTimeText">0 / 5 hrs</span>
+                </div>
+                <div class="w-full bg-gray-800 rounded-full h-1.5 overflow-hidden">
+                    <div id="weeklyTimeBar" class="bg-gradient-to-r from-brand-500 via-brand-400 to-[#C2FCF7] h-1.5 rounded-full" style="width: 0%"></div>
+                </div>
+                <button onclick="logHoursModal()" class="mt-2 w-full text-center text-xs text-gray-300 hover:text-white py-1 bg-gray-800 hover:bg-gray-700 rounded transition border border-gray-700">
+                    + Log Hours Worked
+                </button>
+            </div>
+        </div>
+    </aside>
+
+    <main class="flex-1 flex flex-col min-w-0 overflow-y-auto max-h-screen">
+        <!-- Top Status Bar -->
+        <header class="bg-darkCard/50 border-b border-darkBorder px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 sticky top-0 z-10 backdrop-blur-md">
+            <div>
+                <h2 id="pageTitle" class="text-xl font-bold text-white tracking-tight">Executive Dashboard</h2>
+                <p id="pageSubtitle" class="text-xs text-gray-400">Overview of your transition from Creator to Creative Director</p>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <button onclick="toggleTheme()" class="px-3 py-1.5 bg-gray-900 border border-gray-800 rounded-lg flex items-center space-x-2 text-xs font-medium text-gray-300 hover:text-white transition shadow-sm">
+                    <i id="themeToggleIcon" class="fa-solid fa-sun text-amber-400"></i>
+                    <span id="themeToggleText">Light Mode</span>
+                </button>
+
+                <div class="flex items-center space-x-2 bg-gray-900 px-3 py-1.5 rounded-lg border border-gray-800">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span class="text-xs text-gray-300 font-medium">Target: SA Fashion & Ad Sector</span>
+                </div>
+                <div class="text-right">
+                    <span class="text-xs text-gray-400 block">Overall Completion</span>
+                    <span id="headerCompletionText" class="text-sm font-bold text-brand-400">0%</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dynamic Content Body -->
+        <div class="p-6 max-w-7xl w-full mx-auto space-y-6">
+
+            <!-- TAB 1: DASHBOARD -->
+            <section id="tab-dashboard" class="tab-content space-y-6">
+                <!-- Welcome Banner -->
+                <div class="relative overflow-hidden rounded-2xl glass-panel p-6 border border-brand-500/20 bg-gradient-to-r from-gray-900 via-gray-900 to-brand-900/30">
+                    <div class="relative z-10 max-w-2xl">
+                        <span class="px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-brand-400 bg-brand-500/10 rounded-full border border-brand-500/20">6-Month Accelerator</span>
+                        <h3 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-3 mb-2">Build Your Signature Creative Direction Lens</h3>
+                        <p class="text-sm text-gray-300 leading-relaxed mb-4">
+                            Transitioning from an execution expert (editing, videography, graphic design) to a high-level CD requiring strategic visual language, team brief mastery, color pipeline direction, and South African market resonance.
+                        </p>
+                        <div class="flex flex-wrap gap-3">
+                            <button onclick="switchTab('roadmap')" class="px-4 py-2 bg-brand-500 hover:bg-brand-600 text-white font-medium text-xs rounded-lg transition-colors flex items-center space-x-2 shadow-lg shadow-brand-500/20">
+                                <span>Go to Monthly Roadmap</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                            <button onclick="switchTab('routine')" class="px-4 py-2 bg-gray-800 hover:bg-gray-700 text-gray-200 font-medium text-xs rounded-lg transition border border-gray-700 flex items-center space-x-2">
+                                <i class="fa-solid fa-play text-brand-400"></i>
+                                <span>Start 45-Min Daily Drill</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Core Key Performance Metrics -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="glass-panel p-5 rounded-xl">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-medium text-gray-400">Roadmap Progress</span>
+                            <i class="fa-solid fa-list-check text-brand-400"></i>
+                        </div>
+                        <div class="mt-3 flex items-baseline justify-between">
+                            <span class="text-2xl font-bold text-white" id="statTasksDone">0 / 24</span>
+                            <span class="text-xs text-brand-200 font-semibold" id="statTasksPercent">0%</span>
+                        </div>
+                        <div class="w-full bg-gray-800 rounded-full h-1.5 mt-2">
+                            <div id="barTasksDone" class="bg-brand-400 h-1.5 rounded-full" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel p-5 rounded-xl">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-medium text-gray-400">Portfolio Projects</span>
+                            <i class="fa-solid fa-folder-open text-[#C2FCF7]"></i>
+                        </div>
+                        <div class="mt-3 flex items-baseline justify-between">
+                            <span class="text-2xl font-bold text-white" id="statProjectsDone">0 / 6</span>
+                            <span class="text-xs text-brand-200 font-semibold">Spec Decks</span>
+                        </div>
+                        <div class="w-full bg-gray-800 rounded-full h-1.5 mt-2">
+                            <div id="barProjectsDone" class="bg-[#85BDBF] h-1.5 rounded-full" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel p-5 rounded-xl">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-medium text-gray-400">Hours Dedicated</span>
+                            <i class="fa-regular fa-clock text-emerald-400"></i>
+                        </div>
+                        <div class="mt-3 flex items-baseline justify-between">
+                            <span class="text-2xl font-bold text-white" id="statHoursTotal">0 hrs</span>
+                            <span class="text-xs text-emerald-300 font-semibold">Goal: 120 hrs</span>
+                        </div>
+                        <div class="w-full bg-gray-800 rounded-full h-1.5 mt-2">
+                            <div id="barHoursTotal" class="bg-emerald-400 h-1.5 rounded-full" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel p-5 rounded-xl">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-medium text-gray-400">Creative Eye Streak</span>
+                            <i class="fa-solid fa-fire text-[#C9FBFF]"></i>
+                        </div>
+                        <div class="mt-3 flex items-baseline justify-between">
+                            <span class="text-2xl font-bold text-white" id="statStreak">0 Days</span>
+                            <span class="text-xs text-brand-100 font-semibold">Daily Drills</span>
+                        </div>
+                        <button onclick="logDailyStreak()" class="mt-2 text-xs text-brand-200 hover:underline flex items-center space-x-1">
+                            <span>+ Mark Today Completed</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Roadmap Phase Overview -->
+                    <div class="lg:col-span-2 glass-panel p-6 rounded-2xl">
+                        <h4 class="text-base font-bold text-white mb-4 flex items-center justify-between">
+                            <span>6-Month Focus Timeline</span>
+                            <span class="text-xs text-gray-400 font-normal">5 Hours / Week</span>
+                        </h4>
+                        <div class="space-y-4">
+                            <!-- Month Item 1 -->
+                            <div class="p-3.5 bg-gray-900/60 rounded-xl border border-gray-800 flex items-center justify-between hover:border-brand-500/30 transition">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-8 h-8 rounded-lg bg-brand-500/10 text-brand-400 flex items-center justify-center font-bold text-xs border border-brand-500/20">M1</div>
+                                    <div>
+                                        <h5 class="text-sm font-semibold text-white">Brand Strategy & Cultural Insight</h5>
+                                        <p class="text-xs text-gray-400">Spec Brief: Heritage High-Street Expansion Deck</p>
+                                    </div>
+                                </div>
+                                <span id="badge-m1" class="text-xs px-2.5 py-1 rounded bg-gray-800 text-gray-400 font-medium">Pending</span>
+                            </div>
+                            <!-- Month Item 2 -->
+                            <div class="p-3.5 bg-gray-900/60 rounded-xl border border-gray-800 flex items-center justify-between hover:border-brand-500/30 transition">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-8 h-8 rounded-lg bg-brand-500/10 text-brand-400 flex items-center justify-center font-bold text-xs border border-brand-500/20">M2</div>
+                                    <div>
+                                        <h5 class="text-sm font-semibold text-white">Visual Storytelling & Treatment Writing</h5>
+                                        <p class="text-xs text-gray-400">Spec Brief: "Mzansi Winter" Outerwear Director's Treatment</p>
+                                    </div>
+                                </div>
+                                <span id="badge-m2" class="text-xs px-2.5 py-1 rounded bg-gray-800 text-gray-400 font-medium">Pending</span>
+                            </div>
+                            <!-- Month Item 3 -->
+                            <div class="p-3.5 bg-gray-900/60 rounded-xl border border-gray-800 flex items-center justify-between hover:border-brand-500/30 transition">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-8 h-8 rounded-lg bg-brand-500/10 text-brand-400 flex items-center justify-center font-bold text-xs border border-brand-500/20">M3</div>
+                                    <div>
+                                        <h5 class="text-sm font-semibold text-white">Color Pipeline & Grade Supervision</h5>
+                                        <p class="text-xs text-gray-400">Spec Brief: Street Luxury Look-Book & DaVinci Grade Suite</p>
+                                    </div>
+                                </div>
+                                <span id="badge-m3" class="text-xs px-2.5 py-1 rounded bg-gray-800 text-gray-400 font-medium">Pending</span>
+                            </div>
+                            <!-- Month Item 4 -->
+                            <div class="p-3.5 bg-gray-900/60 rounded-xl border border-gray-800 flex items-center justify-between hover:border-brand-500/30 transition">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-8 h-8 rounded-lg bg-brand-500/10 text-brand-400 flex items-center justify-center font-bold text-xs border border-brand-500/20">M4</div>
+                                    <div>
+                                        <h5 class="text-sm font-semibold text-white">360° Integrated Campaign Rollout</h5>
+                                        <p class="text-xs text-gray-400">Spec Brief: "Culture x Commerce" Multi-Touchpoint Launch</p>
+                                    </div>
+                                </div>
+                                <span id="badge-m4" class="text-xs px-2.5 py-1 rounded bg-gray-800 text-gray-400 font-medium">Pending</span>
+                            </div>
+                            <!-- Month Item 5 -->
+                            <div class="p-3.5 bg-gray-900/60 rounded-xl border border-gray-800 flex items-center justify-between hover:border-brand-500/30 transition">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-8 h-8 rounded-lg bg-brand-500/10 text-brand-400 flex items-center justify-center font-bold text-xs border border-brand-500/20">M5</div>
+                                    <div>
+                                        <h5 class="text-sm font-semibold text-white">Agency Pitching & Client Defense</h5>
+                                        <p class="text-xs text-gray-400">Spec Brief: R2,000,000 Mock Agency Pitch Deck</p>
+                                    </div>
+                                </div>
+                                <span id="badge-m5" class="text-xs px-2.5 py-1 rounded bg-gray-800 text-gray-400 font-medium">Pending</span>
+                            </div>
+                            <!-- Month Item 6 -->
+                            <div class="p-3.5 bg-gray-900/60 rounded-xl border border-gray-800 flex items-center justify-between hover:border-brand-500/30 transition">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-8 h-8 rounded-lg bg-brand-500/10 text-brand-400 flex items-center justify-center font-bold text-xs border border-brand-500/20">M6</div>
+                                    <div>
+                                        <h5 class="text-sm font-semibold text-white">Portfolio Curation & Market Positioning</h5>
+                                        <p class="text-xs text-gray-400">Spec Brief: Digital CD Case Study Suite & Agency Launch</p>
+                                    </div>
+                                </div>
+                                <span id="badge-m6" class="text-xs px-2.5 py-1 rounded bg-gray-800 text-gray-400 font-medium">Pending</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills Growth Overview -->
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-between">
+                        <div>
+                            <h4 class="text-base font-bold text-white mb-2">CD Competency Radar</h4>
+                            <p class="text-xs text-gray-400 mb-4">Track self-ratings across your 5 focus areas.</p>
+                            <div class="relative w-full h-64 flex items-center justify-center">
+                                <canvas id="skillRadarChart"></canvas>
+                            </div>
+                        </div>
+                        <button onclick="switchTab('skills')" class="mt-4 w-full py-2 bg-gray-800 hover:bg-gray-700 text-xs font-medium text-brand-400 rounded-lg border border-gray-700 transition">
+                            Update Skill Self-Assessments <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 2: 6-MONTH ROADMAP -->
+            <section id="tab-roadmap" class="tab-content space-y-6 hidden">
+                <!-- Roadmap Subheader -->
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-gray-900/80 p-4 rounded-xl border border-gray-800">
+                    <div>
+                        <h3 class="text-lg font-bold text-white">6-Month Interactive Accelerator Program</h3>
+                        <p class="text-xs text-gray-400">Structured for 5 hours/week: 2h Theory/Case Deconstruction + 3h Spec Execution</p>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <button onclick="expandAllMonths()" class="px-3 py-1.5 bg-gray-800 hover:bg-gray-700 text-xs text-gray-300 rounded border border-gray-700">Expand All</button>
+                        <button onclick="collapseAllMonths()" class="px-3 py-1.5 bg-gray-800 hover:bg-gray-700 text-xs text-gray-300 rounded border border-gray-700">Collapse All</button>
+                    </div>
+                </div>
+
+                <!-- Accordion Month Cards Container -->
+                <div id="roadmapAccordion" class="space-y-4">
+                    <!-- Month Cards will be dynamically populated by JS with full checklist and project inputs -->
+                </div>
+            </section>
+
+            <!-- TAB 3: DAILY 45-MIN ROUTINE -->
+            <section id="tab-routine" class="tab-content space-y-6 hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Left: Timer & Step-by-Step Guide -->
+                    <div class="glass-panel p-6 rounded-2xl space-y-6">
+                        <div>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-brand-400">Daily Eye Training</span>
+                            <h3 class="text-xl font-bold text-white mt-1">45-Minute Executive Routine</h3>
+                            <p class="text-xs text-gray-400 mt-1">Train your visual eye and reverse-engineer world-class campaigns daily.</p>
+                        </div>
+
+                        <!-- Timer Widget -->
+                        <div class="bg-gray-900/90 p-6 rounded-xl border border-gray-800 text-center space-y-3">
+                            <span id="timerDisplay" class="text-4xl font-mono font-bold text-brand-400 tracking-wider">45:00</span>
+                            <div class="flex justify-center space-x-2">
+                                <button id="timerStartBtn" onclick="toggleTimer()" class="px-4 py-2 bg-brand-500 hover:bg-brand-600 text-white font-semibold text-xs rounded-lg transition">
+                                    Start Session
+                                </button>
+                                <button onclick="resetTimer()" class="px-3 py-2 bg-gray-800 hover:bg-gray-700 text-gray-300 text-xs rounded-lg transition">
+                                    Reset
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Routine Breakdown Steps -->
+                        <div class="space-y-3">
+                            <div class="p-3 bg-gray-900/50 rounded-lg border border-gray-800">
+                                <div class="flex items-center justify-between text-xs font-semibold text-brand-400 mb-1">
+                                    <span>Min 00 - 15</span>
+                                    <span>Cultural & Market Radar</span>
+                                </div>
+                                <p class="text-xs text-gray-300">Scan <em>Bizcommunity SA</em>, <em>Loeries Archive</em>, <em>BoF</em>, and <em>Hypebeast Africa</em>. Identify 1 emerging subculture or editorial shift.</p>
+                            </div>
+
+                            <div class="p-3 bg-gray-900/50 rounded-lg border border-gray-800">
+                                <div class="flex items-center justify-between text-xs font-semibold text-amber-400 mb-1">
+                                    <span>Min 15 - 30</span>
+                                    <span>Visual Deconstruction Drill</span>
+                                </div>
+                                <p class="text-xs text-gray-300">Pick 1 high-end fashion frame or 30s ad. Break down lighting ratio, color palette nodes, and emotional subtext.</p>
+                            </div>
+
+                            <div class="p-3 bg-gray-900/50 rounded-lg border border-gray-800">
+                                <div class="flex items-center justify-between text-xs font-semibold text-emerald-400 mb-1">
+                                    <span>Min 30 - 45</span>
+                                    <span>Color & Pitch Drill</span>
+                                </div>
+                                <p class="text-xs text-gray-300">Practice 15 minutes of DaVinci Resolve color wheel adjustments OR write a 1-paragraph campaign hook for a local SA brand.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Interactive Deconstruction Journal Log -->
+                    <div class="lg:col-span-2 glass-panel p-6 rounded-2xl flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div>
+                                    <h4 class="text-base font-bold text-white">Daily Visual Breakdown Journal</h4>
+                                    <p class="text-xs text-gray-400">Log your daily observations to sharpen campaign articulation.</p>
+                                </div>
+                                <span class="text-xs text-brand-400 font-mono" id="journalDate"></span>
+                            </div>
+
+                            <form id="journalForm" onsubmit="saveJournalEntry(event)" class="space-y-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-300 mb-1">Campaign Analyzed (e.g., Maxhosa SS26 / Nike SA)</label>
+                                    <input type="text" id="jCampaign" required placeholder="e.g. Rich Mnisi 'Alkebulan' Campaign" class="w-full bg-gray-900 border border-gray-800 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-brand-500">
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-xs font-semibold text-gray-300 mb-1">Lighting & Camera Direction</label>
+                                        <textarea id="jLighting" rows="3" placeholder="e.g. Key light hard high-angle tungsten, low fill, 35mm wide lens close-up..." class="w-full bg-gray-900 border border-gray-800 rounded-lg p-2.5 text-xs text-white focus:outline-none focus:border-brand-500"></textarea>
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-semibold text-gray-300 mb-1">Color Grade & Palette Palette</label>
+                                        <textarea id="jColor" rows="3" placeholder="e.g. Warm amber shadows, teal highlights, film grain emulation, lifted blacks..." class="w-full bg-gray-900 border border-gray-800 rounded-lg p-2.5 text-xs text-white focus:outline-none focus:border-brand-500"></textarea>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-300 mb-1">Strategic Hook & Cultural Relevance</label>
+                                    <textarea id="jStrategy" rows="2" placeholder="Why does this appeal to modern SA urban consumers? What is the core insight?" class="w-full bg-gray-900 border border-gray-800 rounded-lg p-2.5 text-xs text-white focus:outline-none focus:border-brand-500"></textarea>
+                                </div>
+
+                                <button type="submit" class="w-full py-2.5 bg-brand-500 hover:bg-brand-600 text-white font-semibold text-xs rounded-lg transition shadow-md">
+                                    <i class="fa-solid fa-bookmark mr-1"></i> Save Entry to Journal
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Saved Journal History -->
+                        <div class="mt-6 border-t border-gray-800 pt-4">
+                            <h5 class="text-xs font-bold text-gray-400 uppercase tracking-wider mb-2">Recent Deconstructions</h5>
+                            <div id="journalHistoryList" class="space-y-2 max-h-48 overflow-y-auto pr-1">
+                                <!-- Saved entries render here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 4: SKILL MATRIX -->
+            <section id="tab-skills" class="tab-content space-y-6 hidden">
+                <div class="glass-panel p-6 rounded-2xl">
+                    <div class="mb-6">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-brand-400">Competency Evaluator</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Creator to Creative Director Skill Gaps</h3>
+                        <p class="text-xs text-gray-400 mt-1">Evaluate your confidence on a scale of 1 to 10 across the 5 core leadership skills.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        <!-- Skill Sliders Form -->
+                        <div class="space-y-5">
+                            <!-- Skill 1 -->
+                            <div class="bg-gray-900/60 p-4 rounded-xl border border-gray-800">
+                                <div class="flex justify-between items-center mb-1">
+                                    <label class="text-sm font-semibold text-white">1. Strategic Campaign Architecture</label>
+                                    <span id="val-skill1" class="text-xs font-bold text-brand-400">1 / 10</span>
+                                </div>
+                                <p class="text-xs text-gray-400 mb-2">Defining consumer insights, 360° campaign pillars, & commercial objectives.</p>
+                                <input type="range" id="slider-skill1" min="1" max="10" value="1" oninput="updateSkillRating('skill1', this.value)" class="w-full accent-brand-500">
+                            </div>
+
+                            <!-- Skill 2 -->
+                            <div class="bg-gray-900/60 p-4 rounded-xl border border-gray-800">
+                                <div class="flex justify-between items-center mb-1">
+                                    <label class="text-sm font-semibold text-white">2. Creative Leadership & Treatment Writing</label>
+                                    <span id="val-skill2" class="text-xs font-bold text-brand-400">1 / 10</span>
+                                </div>
+                                <p class="text-xs text-gray-400 mb-2">Writing director's treatments, briefing photographers/stylists, art directing teams.</p>
+                                <input type="range" id="slider-skill2" min="1" max="10" value="1" oninput="updateSkillRating('skill2', this.value)" class="w-full accent-brand-500">
+                            </div>
+
+                            <!-- Skill 3 -->
+                            <div class="bg-gray-900/60 p-4 rounded-xl border border-gray-800">
+                                <div class="flex justify-between items-center mb-1">
+                                    <label class="text-sm font-semibold text-white">3. Commercial Strategy & SA Cultural Intel</label>
+                                    <span id="val-skill3" class="text-xs font-bold text-brand-400">1 / 10</span>
+                                </div>
+                                <p class="text-xs text-gray-400 mb-2">Translating local subcultures (Amapiano, Joburg street, heritage) into pitch wins.</p>
+                                <input type="range" id="slider-skill3" min="1" max="10" value="1" oninput="updateSkillRating('skill3', this.value)" class="w-full accent-brand-500">
+                            </div>
+
+                            <!-- Skill 4 -->
+                            <div class="bg-gray-900/60 p-4 rounded-xl border border-gray-800">
+                                <div class="flex justify-between items-center mb-1">
+                                    <label class="text-sm font-semibold text-white">4. Advanced Color Grading Pipeline</label>
+                                    <span id="val-skill4" class="text-xs font-bold text-brand-400">1 / 10</span>
+                                </div>
+                                <p class="text-xs text-gray-400 mb-2">DaVinci Resolve node workflow, film print emulation, color tone supervision.</p>
+                                <input type="range" id="slider-skill4" min="1" max="10" value="1" oninput="updateSkillRating('skill4', this.value)" class="w-full accent-brand-500">
+                            </div>
+
+                            <!-- Skill 5 -->
+                            <div class="bg-gray-900/60 p-4 rounded-xl border border-gray-800">
+                                <div class="flex justify-between items-center mb-1">
+                                    <label class="text-sm font-semibold text-white">5. Large-Scale Visual Storytelling</label>
+                                    <span id="val-skill5" class="text-xs font-bold text-brand-400">1 / 10</span>
+                                </div>
+                                <p class="text-xs text-gray-400 mb-2">Pacing, cinematic camera blocking, broadcast & high-end fashion spot composition.</p>
+                                <input type="range" id="slider-skill5" min="1" max="10" value="1" oninput="updateSkillRating('skill5', this.value)" class="w-full accent-brand-500">
+                            </div>
+                        </div>
+
+                        <!-- Skill Radar Visualization -->
+                        <div class="flex flex-col justify-center items-center bg-gray-900/40 p-6 rounded-2xl border border-gray-800">
+                            <h4 class="text-sm font-bold text-white mb-2">Interactive Competency Profile</h4>
+                            <p class="text-xs text-gray-400 mb-4 text-center">Aim to achieve 8+ ratings in all categories by Month 6.</p>
+                            <div class="w-full h-80 relative flex items-center justify-center">
+                                <canvas id="skillMatrixRadar"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 5: TREATMENT SANDBOX -->
+            <section id="tab-treatment" class="tab-content space-y-6 hidden">
+                <div class="glass-panel p-6 rounded-2xl">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                        <div>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-brand-400">Treatment Generator</span>
+                            <h3 class="text-xl font-bold text-white mt-1">Creative Director Brief Sandbox</h3>
+                            <p class="text-xs text-gray-400 mt-1">Draft agency-standard campaign treatments for South African spec clients.</p>
+                        </div>
+                        <button onclick="exportTreatmentDeck()" class="px-4 py-2 bg-brand-500 hover:bg-brand-600 text-white font-medium text-xs rounded-lg transition flex items-center space-x-2">
+                            <i class="fa-solid fa-download"></i>
+                            <span>Copy Treatment Deck</span>
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                        <!-- Input Control Panel -->
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-300 mb-1">Select Spec Brief Target</label>
+                                <select id="treatClient" onchange="loadBriefTemplate(this.value)" class="w-full bg-gray-900 border border-gray-800 rounded-lg p-2.5 text-xs text-white focus:outline-none focus:border-brand-500">
+                                    <option value="heritage">M1: Heritage High-Street Capsule (e.g., Tshepo / Maxhosa)</option>
+                                    <option value="winter">M2: Mzansi Winter Outerwear (e.g., Shelflife / Relay)</option>
+                                    <option value="luxury">M3: Street Luxury Look-Book (e.g., GalXBoy / S.P.C.C)</option>
+                                    <option value="integrated">M4: Culture x Commerce Crossover (e.g., Nando's x Maybelline)</option>
+                                    <option value="agency">M5: Full Agency Pitch Deck (R2M Studio 88 Brief)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-300 mb-1">Cultural Hook / Consumer Insight</label>
+                                <textarea id="treatInsight" rows="3" placeholder="What core cultural shift or urban South African insight drives this project?" class="w-full bg-gray-900 border border-gray-800 rounded-lg p-2.5 text-xs text-white focus:outline-none focus:border-brand-500"></textarea>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-300 mb-1">Visual Direction & Camera Language</label>
+                                <textarea id="treatVisual" rows="3" placeholder="Define lens choice, lighting warmth, camera motion, and location mood." class="w-full bg-gray-900 border border-gray-800 rounded-lg p-2.5 text-xs text-white focus:outline-none focus:border-brand-500"></textarea>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-300 mb-1">Color Palette & Grading Tone</label>
+                                <input type="text" id="treatColor" placeholder="e.g. Golden hour warm skin tones, rich crushed blacks, Kodak 2383 look" class="w-full bg-gray-900 border border-gray-800 rounded-lg p-2.5 text-xs text-white focus:outline-none focus:border-brand-500">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-300 mb-1">Wardrobe & Styling Guidance</label>
+                                <input type="text" id="treatWardrobe" placeholder="e.g. Heavy knits, exaggerated silhouettes, elevated local craftsmanship" class="w-full bg-gray-900 border border-gray-800 rounded-lg p-2.5 text-xs text-white focus:outline-none focus:border-brand-500">
+                            </div>
+                        </div>
+
+                        <!-- Live Treatment Deck Preview -->
+                        <div class="lg:col-span-2 bg-gray-900 p-6 rounded-2xl border border-gray-800 space-y-6 relative font-serif">
+                            <div class="border-b border-gray-800 pb-4 flex justify-between items-start">
+                                <div>
+                                    <span class="text-xs font-sans tracking-widest text-brand-500 uppercase font-semibold">Director's Treatment</span>
+                                    <h2 id="prevTitle" class="text-2xl font-bold text-white mt-1">HERITAGE HIGH-STREET CAPSULE</h2>
+                                    <p class="text-xs font-sans text-gray-400 mt-0.5">Prepared by Creative Director Spec Candidate</p>
+                                </div>
+                                <span class="px-2.5 py-1 font-sans text-xs bg-brand-500/10 text-brand-400 border border-brand-500/20 rounded">CONFIDENTIAL PITCH</span>
+                            </div>
+
+                            <!-- Section 1: Strategic Insight -->
+                            <div class="space-y-1 font-sans">
+                                <h4 class="text-xs font-bold text-brand-400 uppercase tracking-wider">01. Cultural Insight & Strategic Hook</h4>
+                                <p id="prevInsight" class="text-sm text-gray-300 leading-relaxed italic">
+                                    "Modern urban youth in Johannesburg and Cape Town seek luxury that honors indigenous heritage while seamlessly adapting to high-street global fashion norms."
+                                </p>
+                            </div>
+
+                            <!-- Section 2: Visual & Camera Direction -->
+                            <div class="space-y-1 font-sans">
+                                <h4 class="text-xs font-bold text-brand-400 uppercase tracking-wider">02. Cinematic & Visual Aesthetic</h4>
+                                <p id="prevVisual" class="text-sm text-gray-300 leading-relaxed">
+                                    Tactile, high-contrast visual pacing using fluid camera motion to mirror the rhythmic energy of urban South Africa.
+                                </p>
+                            </div>
+
+                            <!-- Section 3: Color Tone & Styling -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 font-sans pt-2">
+                                <div class="bg-gray-800/60 p-3.5 rounded-lg border border-gray-700">
+                                    <h5 class="text-xs font-semibold text-amber-400 mb-1">Color Palette Node</h5>
+                                    <p id="prevColor" class="text-xs text-gray-300">Golden hour warm skin tones, rich crushed blacks, Kodak 2383 look</p>
+                                </div>
+                                <div class="bg-gray-800/60 p-3.5 rounded-lg border border-gray-700">
+                                    <h5 class="text-xs font-semibold text-amber-400 mb-1">Wardrobe Direction</h5>
+                                    <p id="prevWardrobe" class="text-xs text-gray-300">Heavy knits, exaggerated silhouettes, elevated local craftsmanship</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 6: SA MARKET INTEL -->
+            <section id="tab-intel" class="tab-content space-y-6 hidden">
+                <div class="glass-panel p-6 rounded-2xl">
+                    <div class="mb-6">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-brand-400">Industry Directory</span>
+                        <h3 class="text-xl font-bold text-white mt-1">South African Ad & Fashion Intelligence Vault</h3>
+                        <p class="text-xs text-gray-400 mt-1">Essential regional references, awards archives, agencies, and reading lists.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- SA Ad & Agency Platforms -->
+                        <div class="bg-gray-900/60 p-5 rounded-xl border border-gray-800 space-y-3">
+                            <h4 class="text-sm font-bold text-white flex items-center space-x-2">
+                                <i class="fa-solid fa-trophy text-brand-500"></i>
+                                <span>Key Regional Benchmark Archives</span>
+                            </h4>
+                            <ul class="space-y-2 text-xs text-gray-300">
+                                <li class="p-2 bg-gray-800/50 rounded hover:bg-gray-800 transition">
+                                    <strong class="text-brand-400 block">The Loeries Archive</strong>
+                                    Study Grand Prix & Gold winning campaign decks in Africa/Middle East.
+                                </li>
+                                <li class="p-2 bg-gray-800/50 rounded hover:bg-gray-800 transition">
+                                    <strong class="text-brand-400 block">SCOPEN Agency Scope SA</strong>
+                                    Read annual research on client expectations for creative directors in SA.
+                                </li>
+                                <li class="p-2 bg-gray-800/50 rounded hover:bg-gray-800 transition">
+                                    <strong class="text-brand-400 block">Bizcommunity Marketing</strong>
+                                    Daily tracking of account wins, campaign launches, and agency talent shifts in South Africa.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- High Fashion & Streetwear Reference -->
+                        <div class="bg-gray-900/60 p-5 rounded-xl border border-gray-800 space-y-3">
+                            <h4 class="text-sm font-bold text-white flex items-center space-x-2">
+                                <i class="fa-solid fa-shirt text-amber-500"></i>
+                                <span>Top Local Brand References</span>
+                            </h4>
+                            <ul class="space-y-2 text-xs text-gray-300">
+                                <li class="p-2 bg-gray-800/50 rounded">
+                                    <strong class="text-amber-400 block">Luxury & Heritage</strong>
+                                    Maxhosa Africa, Rich Mnisi, Thebe Magugu, Tshepo Jeans.
+                                </li>
+                                <li class="p-2 bg-gray-800/50 rounded">
+                                    <strong class="text-amber-400 block">Streetwear & Culture</strong>
+                                    Shelflife, GalXBoy, S.P.C.C, Wandala, Broke Boys.
+                                </li>
+                                <li class="p-2 bg-gray-800/50 rounded">
+                                    <strong class="text-amber-400 block">Retail Giants</strong>
+                                    Woolworths SA, Foschini Group (TFG), Markham, Studio 88.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Essential Reading List -->
+                        <div class="bg-gray-900/60 p-5 rounded-xl border border-gray-800 space-y-3">
+                            <h4 class="text-sm font-bold text-white flex items-center space-x-2">
+                                <i class="fa-solid fa-book text-emerald-500"></i>
+                                <span>Core Reading List</span>
+                            </h4>
+                            <ul class="space-y-2 text-xs text-gray-300">
+                                <li class="p-2 bg-gray-800/50 rounded">
+                                    <span class="text-white font-semibold">Hey, Whipple, Squeeze This</span>
+                                    <span class="text-gray-400 block">by Luke Sullivan (Ad Strategy Classic)</span>
+                                </li>
+                                <li class="p-2 bg-gray-800/50 rounded">
+                                    <span class="text-white font-semibold">Pitch Anything</span>
+                                    <span class="text-gray-400 block">by Oren Klaff (Pitch Mechanics)</span>
+                                </li>
+                                <li class="p-2 bg-gray-800/50 rounded">
+                                    <span class="text-white font-semibold">Color Correction Handbook</span>
+                                    <span class="text-gray-400 block">by Alexis Van Hurkman (DaVinci Bible)</span>
+                                </li>
+                                <li class="p-2 bg-gray-800/50 rounded">
+                                    <span class="text-white font-semibold">The Art of Looking Sideways</span>
+                                    <span class="text-gray-400 block">by Alan Fletcher (Visual Language)</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script>
+        /* State Persistence Management */
+        const STORAGE_KEY = 'AtelierCD_User_State_v1';
+
+        let appState = {
+            theme: 'dark',
+            loggedHours: 0,
+            streakDays: 0,
+            skills: {
+                skill1: 2,
+                skill2: 3,
+                skill3: 2,
+                skill4: 2,
+                skill5: 3
+            },
+            completedTasks: {},
+            projectSubmissions: {},
+            journalEntries: []
+        };
+
+        // Roadmap Months Configuration
+        const roadmapData = [
+            {
+                month: 1,
+                title: "Brand Strategy & Cultural Insight",
+                focus: "Shifting from visual creation to defining core consumer insights and strategic brand hooks.",
+                specProject: "Heritage High-Street Brand Expansion Deck",
+                projectBrief: "Create a 10-slide brand strategy deck for an iconic SA luxury brand (e.g., Tshepo Jeans or Maxhosa) launching an urban high-street streetwear capsule.",
+                tasks: [
+                    "Deconstruct 3 Gold-winning Loeries strategy decks from the archive.",
+                    "Define target persona and cultural insight for Joburg/Cape Town youth.",
+                    "Draft 3 core brand visual pillars for the capsule collection.",
+                    "Complete final 10-slide strategy deck submission."
+                ]
+            },
+            {
+                month: 2,
+                title: "Visual Storytelling & Treatment Writing",
+                focus: "Translating strategy into director treatments, visual moodboards, and team briefs.",
+                specProject: "'Mzansi Winter' Outerwear Director's Treatment",
+                projectBrief: "Develop a 12-page Creative Director Treatment for a local streetwear or retail brand (e.g. Shelflife / Relay Jeans) winter outerwear launch.",
+                tasks: [
+                    "Research film treatments on Servicevision and Instagram CD accounts.",
+                    "Select location moodboard reflecting Joburg inner-city industrial architecture.",
+                    "Write camera direction, lighting setup, and audio/wardrobe briefs.",
+                    "Compile a 30-second spec mood reel cut from existing footage."
+                ]
+            },
+            {
+                month: 3,
+                title: "Color Pipeline & Grade Supervision",
+                focus: "Master technical color grading in DaVinci Resolve and building visual color palettes.",
+                specProject: "Street Luxury Look-Book & Technical Color Suite",
+                projectBrief: "Direct and grade a spec look-book campaign for a high-concept local streetwear label (e.g. GalXBoy or S.P.C.C).",
+                tasks: [
+                    "Study film emulation and node setups in DaVinci Resolve.",
+                    "Grade RAW fashion footage using 3 looks (35mm film, warm pop, bleach bypass).",
+                    "Build a brand color palette style guide with HEX & node breakdowns.",
+                    "Publish side-by-side color showreel breakdown."
+                ]
+            },
+            {
+                month: 4,
+                title: "360° Integrated Campaign Execution",
+                focus: "Multi-channel rollouts across OOH billboards, TikTok/Reels social architecture, and physical activations.",
+                specProject: "'Culture x Commerce' Cross-Industry Launch",
+                projectBrief: "Design a 360° campaign for a cross-industry brand partnership (e.g., Automotive x Local Streetware or Nando's x Maybelline).",
+                tasks: [
+                    "Map out key OOH billboard mockups (Gauteng / Cape Town highway sites).",
+                    "Design short-form TikTok & Instagram content rollout calendar.",
+                    "Develop an experiential pop-up store concept narrative.",
+                    "Consolidate 360° campaign touchpoints deck."
+                ]
+            },
+            {
+                month: 5,
+                title: "Agency Pitching & Executive Presentation",
+                focus: "Pitch deck mechanics, client Q&A defense, and executive storytelling under pressure.",
+                specProject: "The Agency Pitch Deck (Spec Client: Studio 88 or Woolworths SA)",
+                projectBrief: "Respond to a mock R2,000,000 seasonal campaign brief with full agency deck and budget breakdown.",
+                tasks: [
+                    "Read 'Pitch Anything' by Oren Klaff.",
+                    "Build R2M budget allocation (Production, Talent, Color, Media Spend).",
+                    "Assemble full agency pitch deck with creative rationale & storyboards.",
+                    "Record a 5-minute video pitch delivering the deck in character as CD."
+                ]
+            },
+            {
+                month: 6,
+                title: "Portfolio Curation & Market Positioning",
+                focus: "Packaging your spec work into an elite, agency-ready Creative Director showcase.",
+                specProject: "Interactive Creative Director Case Study Suite",
+                projectBrief: "Package all 5 spec projects into a clean PDF deck or web portfolio highlighting your CD thought process.",
+                tasks: [
+                    "Format each case study: Brief -> Insight -> Strategy -> Visual -> Impact.",
+                    "Refine personal Creative Director bio and strategic lens statement.",
+                    "Reach out to 5 local agency Executive CDs or fashion directors for review.",
+                    "Final launch of CD portfolio."
+                ]
+            }
+        ];
+
+        /* Chart Instances */
+        let radarChartInstance = null;
+        let matrixRadarInstance = null;
+
+        // Initialize Application
+        window.addEventListener('DOMContentLoaded', () => {
+            loadState();
+            renderRoadmap();
+            initCharts();
+            updateDashboardMetrics();
+            renderJournalHistory();
+            setupTreatmentLiveInputs();
+            loadBriefTemplate('heritage');
+            
+            document.getElementById('journalDate').innerText = new Date().toLocaleDateString('en-ZA', { day: 'numeric', month: 'short', year: 'numeric' });
+            
+            // Mobile sidebar toggle
+            document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+                const nav = document.getElementById('sidebarNav');
+                nav.classList.toggle('hidden');
+            });
+        });
+
+        // Save & Load Functions
+        function saveState() {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+            updateDashboardMetrics();
+            updateCharts();
+        }
+
+        function loadState() {
+            const saved = localStorage.getItem(STORAGE_KEY);
+            if (saved) {
+                try {
+                    appState = { ...appState, ...JSON.parse(saved) };
+                } catch (e) {
+                    console.error("Could not parse saved state");
+                }
+            }
+
+            applyTheme(appState.theme || 'dark');
+
+            // Load slider inputs
+            for (let i = 1; i <= 5; i++) {
+                const slider = document.getElementById(`slider-skill${i}`);
+                if (slider) {
+                    slider.value = appState.skills[`skill${i}`] || 2;
+                    document.getElementById(`val-skill${i}`).innerText = `${slider.value} / 10`;
+                }
+            }
+        }
+
+        /* Tab Navigation Handler */
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            const target = document.getElementById(`tab-${tabId}`);
+            if (target) target.classList.remove('hidden');
+
+            document.querySelectorAll('.nav-item').forEach(btn => {
+                btn.classList.remove('bg-brand-500/10', 'text-brand-400', 'border', 'border-brand-500/20');
+                btn.classList.add('text-gray-400');
+            });
+            const activeBtn = document.getElementById(`nav-${tabId}`);
+            if (activeBtn) {
+                activeBtn.classList.add('bg-brand-500/10', 'text-brand-400', 'border', 'border-brand-500/20');
+                activeBtn.classList.remove('text-gray-400');
+            }
+
+            const pageTitle = document.getElementById('pageTitle');
+            const pageSubtitle = document.getElementById('pageSubtitle');
+            const titles = {
+                dashboard: { main: "Executive Dashboard", sub: "Overview of your transition from Creator to Creative Director" },
+                roadmap: { main: "6-Month Accelerator Roadmap", sub: "Structured 5 hrs/week action plan & spec project portfolio" },
+                routine: { main: "Daily 45-Min Executive Drill", sub: "Train your visual eye & reverse-engineer top campaigns" },
+                skills: { main: "CD Skill Matrix & Gap Grading", sub: "Self-evaluations across 5 essential leadership competencies" },
+                treatment: { main: "Director Treatment Sandbox", sub: "Draft agency-standard pitch treatments for SA spec clients" },
+                intel: { main: "SA Market Intel & Resource Vault", sub: "Regional benchmarks, agency scope studies, and core reading" }
+            };
+            if (titles[tabId] && pageTitle && pageSubtitle) {
+                pageTitle.innerText = titles[tabId].main;
+                pageSubtitle.innerText = titles[tabId].sub;
+            }
+
+            if (tabId === 'dashboard' || tabId === 'skills') {
+                setTimeout(updateCharts, 50);
+            }
+        }
+
+        /* Roadmap Accordion Rendering */
+        function renderRoadmap() {
+            const container = document.getElementById('roadmapAccordion');
+            if (!container) return;
+
+            container.innerHTML = roadmapData.map((m) => {
+                const savedProjectUrl = appState.projectSubmissions[`m${m.month}`] || '';
+
+                const tasksHtml = m.tasks.map((task, tIdx) => {
+                    const taskId = `m${m.month}-t${tIdx}`;
+                    const checked = appState.completedTasks[taskId] ? 'checked' : '';
+                    return `
+                        <label class="flex items-start space-x-3 text-xs text-gray-300 cursor-pointer p-2 hover:bg-gray-800/40 rounded transition">
+                            <input type="checkbox" onchange="toggleTask('${taskId}')" ${checked} class="mt-0.5 rounded border-gray-700 bg-gray-900 text-brand-500 focus:ring-brand-500 accent-brand-500">
+                            <span class="${checked ? 'line-through text-gray-500' : ''}">${task}</span>
+                        </label>
+                    `;
+                }).join('');
+
+                return `
+                    <div class="glass-panel rounded-xl border border-gray-800 overflow-hidden">
+                        <div class="p-4 bg-gray-900/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3 cursor-pointer select-none" onclick="toggleMonth(${m.month})">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-9 h-9 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center font-bold text-sm border border-brand-500/20 flex-shrink-0">
+                                    M${m.month}
+                                </div>
+                                <div>
+                                    <div class="flex items-center space-x-2">
+                                        <h4 class="text-sm font-bold text-white">${m.title}</h4>
+                                        <span class="text-[10px] px-2 py-0.5 rounded bg-brand-500/10 text-brand-400 font-medium">Month ${m.month}</span>
+                                    </div>
+                                    <p class="text-xs text-gray-400 mt-0.5">${m.focus}</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <span id="monthBadge-${m.month}" class="text-xs px-2.5 py-1 rounded bg-gray-800 text-gray-400 font-medium">Pending</span>
+                                <i id="monthIcon-${m.month}" class="fa-solid fa-chevron-down text-xs text-gray-400 transition-transform"></i>
+                            </div>
+                        </div>
+
+                        <div id="monthBody-${m.month}" class="p-5 border-t border-gray-800 space-y-4 hidden">
+                            <!-- Spec Project Brief -->
+                            <div class="p-4 bg-gray-900/90 rounded-xl border border-brand-500/20">
+                                <div class="flex items-center justify-between mb-1">
+                                    <span class="text-xs font-bold text-brand-400 uppercase tracking-wider"><i class="fa-solid fa-trophy mr-1"></i> Industry Spec Portfolio Brief</span>
+                                    <span class="text-xs text-gray-400">Spec Project #${m.month}</span>
+                                </div>
+                                <h5 class="text-sm font-bold text-white mb-1">${m.specProject}</h5>
+                                <p class="text-xs text-gray-300 leading-relaxed">${m.projectBrief}</p>
+
+                                <div class="mt-3 pt-3 border-t border-gray-800 flex flex-col sm:flex-row gap-2 items-center">
+                                    <input type="text" id="projUrl-${m.month}" value="${savedProjectUrl}" placeholder="Paste Deck URL (Google Drive / Behance / Figma)..." class="w-full sm:flex-1 bg-gray-900 border border-gray-800 rounded-lg px-3 py-1.5 text-xs text-white focus:outline-none focus:border-brand-500">
+                                    <button onclick="saveProjectLink(${m.month})" class="w-full sm:w-auto px-3 py-1.5 bg-brand-500 hover:bg-brand-600 text-white font-medium text-xs rounded-lg transition whitespace-nowrap">
+                                        Save Link
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div>
+                                <h6 class="text-xs font-bold text-gray-400 uppercase tracking-wider mb-2">Milestone Checklist (5 hrs/week)</h6>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-1 bg-gray-900/40 p-2 rounded-xl border border-gray-800">
+                                    ${tasksHtml}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            updateMonthBadges();
+        }
+
+        function toggleMonth(monthNum) {
+            const body = document.getElementById(`monthBody-${monthNum}`);
+            const icon = document.getElementById(`monthIcon-${monthNum}`);
+            if (body) {
+                const isHidden = body.classList.contains('hidden');
+                body.classList.toggle('hidden');
+                if (icon) {
+                    icon.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+                }
+            }
+        }
+
+        function expandAllMonths() {
+            roadmapData.forEach(m => {
+                const body = document.getElementById(`monthBody-${m.month}`);
+                const icon = document.getElementById(`monthIcon-${m.month}`);
+                if (body) body.classList.remove('hidden');
+                if (icon) icon.style.transform = 'rotate(180deg)';
+            });
+        }
+
+        function collapseAllMonths() {
+            roadmapData.forEach(m => {
+                const body = document.getElementById(`monthBody-${m.month}`);
+                const icon = document.getElementById(`monthIcon-${m.month}`);
+                if (body) body.classList.add('hidden');
+                if (icon) icon.style.transform = 'rotate(0deg)';
+            });
+        }
+
+        function toggleTask(taskId) {
+            appState.completedTasks[taskId] = !appState.completedTasks[taskId];
+            saveState();
+            renderRoadmap();
+        }
+
+        function saveProjectLink(monthNum) {
+            const input = document.getElementById(`projUrl-${monthNum}`);
+            if (input) {
+                appState.projectSubmissions[`m${monthNum}`] = input.value;
+                saveState();
+                toast(`Month ${monthNum} project link saved!`);
+                updateMonthBadges();
+            }
+        }
+
+        function updateMonthBadges() {
+            roadmapData.forEach(m => {
+                const badge = document.getElementById(`badge-m${m.month}`);
+                const accordionBadge = document.getElementById(`monthBadge-${m.month}`);
+                
+                let completedCount = 0;
+                m.tasks.forEach((_, tIdx) => {
+                    if (appState.completedTasks[`m${m.month}-t${tIdx}`]) completedCount++;
+                });
+
+                const hasProject = !!appState.projectSubmissions[`m${m.month}`];
+                const isComplete = completedCount === m.tasks.length && hasProject;
+                const isStarted = completedCount > 0 || hasProject;
+
+                let statusText = "Pending";
+                let statusClass = "bg-gray-800 text-gray-400";
+
+                if (isComplete) {
+                    statusText = "Completed";
+                    statusClass = "bg-emerald-500/10 text-emerald-400 border border-emerald-500/20";
+                } else if (isStarted) {
+                    statusText = `${completedCount}/${m.tasks.length} Tasks`;
+                    statusClass = "bg-brand-500/10 text-brand-400 border border-brand-500/20";
+                }
+
+                if (badge) {
+                    badge.innerText = statusText;
+                    badge.className = `text-xs px-2.5 py-1 rounded font-medium ${statusClass}`;
+                }
+                if (accordionBadge) {
+                    accordionBadge.innerText = statusText;
+                    accordionBadge.className = `text-xs px-2.5 py-1 rounded font-medium ${statusClass}`;
+                }
+            });
+        }
+
+        function updateDashboardMetrics() {
+            let totalTasks = 0;
+            let completedTasks = 0;
+            roadmapData.forEach(m => {
+                m.tasks.forEach((_, tIdx) => {
+                    totalTasks++;
+                    if (appState.completedTasks[`m${m.month}-t${tIdx}`]) completedTasks++;
+                });
+            });
+
+            const tasksPercent = totalTasks > 0 ? Math.round((completedTasks / totalTasks) * 100) : 0;
+            
+            const statTasksDone = document.getElementById('statTasksDone');
+            const statTasksPercent = document.getElementById('statTasksPercent');
+            const barTasksDone = document.getElementById('barTasksDone');
+
+            if (statTasksDone) statTasksDone.innerText = `${completedTasks} / ${totalTasks}`;
+            if (statTasksPercent) statTasksPercent.innerText = `${tasksPercent}%`;
+            if (barTasksDone) barTasksDone.style.width = `${tasksPercent}%`;
+
+            let projectsDone = 0;
+            for (let i = 1; i <= 6; i++) {
+                if (appState.projectSubmissions[`m${i}`] && appState.projectSubmissions[`m${i}`].trim() !== '') {
+                    projectsDone++;
+                }
+            }
+            const statProjectsDone = document.getElementById('statProjectsDone');
+            const barProjectsDone = document.getElementById('barProjectsDone');
+            if (statProjectsDone) statProjectsDone.innerText = `${projectsDone} / 6`;
+            if (barProjectsDone) barProjectsDone.style.width = `${Math.round((projectsDone / 6) * 100)}%`;
+
+            const hours = appState.loggedHours || 0;
+            const statHoursTotal = document.getElementById('statHoursTotal');
+            const barHoursTotal = document.getElementById('barHoursTotal');
+            const weeklyTimeText = document.getElementById('weeklyTimeText');
+            const weeklyTimeBar = document.getElementById('weeklyTimeBar');
+
+            if (statHoursTotal) statHoursTotal.innerText = `${hours} hrs`;
+            if (barHoursTotal) barHoursTotal.style.width = `${Math.min(100, Math.round((hours / 120) * 100))}%`;
+            
+            const weeklyHours = hours % 5;
+            if (weeklyTimeText) weeklyTimeText.innerText = `${weeklyHours} / 5 hrs`;
+            if (weeklyTimeBar) weeklyTimeBar.style.width = `${(weeklyHours / 5) * 100}%`;
+
+            const statStreak = document.getElementById('statStreak');
+            if (statStreak) statStreak.innerText = `${appState.streakDays || 0} Days`;
+
+            const headerCompletionText = document.getElementById('headerCompletionText');
+            const overallPercent = Math.round((tasksPercent * 0.6) + ((projectsDone / 6) * 40));
+            if (headerCompletionText) headerCompletionText.innerText = `${overallPercent}%`;
+
+            updateMonthBadges();
+        }
+
+        function logHoursModal() {
+            const input = prompt("How many hours did you work on your CD roadmap this week?", "1");
+            if (input !== null) {
+                const parsed = parseFloat(input);
+                if (!isNaN(parsed) && parsed > 0) {
+                    appState.loggedHours = (appState.loggedHours || 0) + parsed;
+                    saveState();
+                    toast(`Logged +${parsed} hours! Total: ${appState.loggedHours} hrs`);
+                }
+            }
+        }
+
+        function logDailyStreak() {
+            appState.streakDays = (appState.streakDays || 0) + 1;
+            saveState();
+            toast(`Streak updated! Current streak: ${appState.streakDays} days 🔥`);
+        }
+
+        function updateSkillRating(skillKey, value) {
+            appState.skills[skillKey] = parseInt(value, 10);
+            const valDisplay = document.getElementById(`val-${skillKey}`);
+            if (valDisplay) valDisplay.innerText = `${value} / 10`;
+            saveState();
+        }
+
+        /* Theme Toggle Controller */
+        function applyTheme(theme) {
+            const htmlEl = document.documentElement;
+            const icon = document.getElementById('themeToggleIcon');
+            const text = document.getElementById('themeToggleText');
+
+            if (theme === 'light') {
+                htmlEl.classList.remove('dark');
+                if (icon) icon.className = "fa-solid fa-moon text-indigo-600";
+                if (text) text.innerText = "Dark Mode";
+            } else {
+                htmlEl.classList.add('dark');
+                if (icon) icon.className = "fa-solid fa-sun text-amber-400";
+                if (text) text.innerText = "Light Mode";
+            }
+            appState.theme = theme;
+        }
+
+        function toggleTheme() {
+            const currentTheme = document.documentElement.classList.contains('dark') ? 'dark' : 'light';
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            applyTheme(newTheme);
+            saveState();
+        }
+
+        /* 45-Min Routine Timer Logic */
+        let timerInterval = null;
+        let timerSeconds = 45 * 60;
+        let isTimerRunning = false;
+
+        function toggleTimer() {
+            const btn = document.getElementById('timerStartBtn');
+            if (!isTimerRunning) {
+                isTimerRunning = true;
+                btn.innerText = "Pause Session";
+                btn.classList.replace('bg-brand-500', 'bg-amber-600');
+                timerInterval = setInterval(() => {
+                    if (timerSeconds > 0) {
+                        timerSeconds--;
+                        updateTimerDisplay();
+                    } else {
+                        clearInterval(timerInterval);
+                        isTimerRunning = false;
+                        btn.innerText = "Start Session";
+                        toast("45-Minute Drill Complete! Log your journal entry.");
+                    }
+                }, 1000);
+            } else {
+                clearInterval(timerInterval);
+                isTimerRunning = false;
+                btn.innerText = "Resume Session";
+                btn.classList.replace('bg-amber-600', 'bg-brand-500');
+            }
+        }
+
+        function resetTimer() {
+            clearInterval(timerInterval);
+            isTimerRunning = false;
+            timerSeconds = 45 * 60;
+            updateTimerDisplay();
+            const btn = document.getElementById('timerStartBtn');
+            btn.innerText = "Start Session";
+            btn.className = "px-4 py-2 bg-brand-500 hover:bg-brand-600 text-white font-semibold text-xs rounded-lg transition";
+        }
+
+        function updateTimerDisplay() {
+            const mins = Math.floor(timerSeconds / 60);
+            const secs = timerSeconds % 60;
+            document.getElementById('timerDisplay').innerText = 
+                `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+        }
+
+        /* Journal Log Entry */
+        function saveJournalEntry(e) {
+            e.preventDefault();
+            const entry = {
+                date: new Date().toLocaleDateString('en-ZA'),
+                campaign: document.getElementById('jCampaign').value,
+                lighting: document.getElementById('jLighting').value,
+                color: document.getElementById('jColor').value,
+                strategy: document.getElementById('jStrategy').value
+            };
+
+            appState.journalEntries.unshift(entry);
+            if (appState.journalEntries.length > 10) appState.journalEntries.pop();
+
+            saveState();
+            renderJournalHistory();
+            document.getElementById('journalForm').reset();
+            toast("Journal entry saved!");
+        }
+
+        function renderJournalHistory() {
+            const list = document.getElementById('journalHistoryList');
+            if (!list) return;
+            if (appState.journalEntries.length === 0) {
+                list.innerHTML = `<p class="text-xs text-gray-500 italic">No visual deconstructions saved yet.</p>`;
+                return;
+            }
+
+            list.innerHTML = appState.journalEntries.map(j => `
+                <div class="p-3 bg-gray-900/60 rounded-lg border border-gray-800 space-y-1">
+                    <div class="flex justify-between items-center text-xs">
+                        <strong class="text-brand-400 font-semibold">${j.campaign}</strong>
+                        <span class="text-gray-500 text-[10px]">${j.date}</span>
+                    </div>
+                    <p class="text-xs text-gray-300"><strong>Lighting:</strong> ${j.lighting}</p>
+                    <p class="text-xs text-gray-300"><strong>Color:</strong> ${j.color}</p>
+                    <p class="text-xs text-gray-400 italic">"${j.strategy}"</p>
+                </div>
+            `).join('');
+        }
+
+        /* Brief Sandbox Templates */
+        const briefTemplates = {
+            heritage: {
+                title: "HERITAGE HIGH-STREET CAPSULE",
+                insight: "Modern urban youth in Johannesburg and Cape Town seek luxury that honors indigenous heritage while seamlessly adapting to high-street global fashion norms.",
+                visual: "Tactile, high-contrast visual pacing using fluid camera motion to mirror the rhythmic energy of urban South Africa.",
+                color: "Golden hour warm skin tones, rich crushed blacks, Kodak 2383 look",
+                wardrobe: "Heavy knits, exaggerated silhouettes, elevated local craftsmanship"
+            },
+            winter: {
+                title: "MZANSI WINTER OUTERWEAR LAUNCH",
+                insight: "High winter in Gauteng requires street durability paired with bold industrial outerwear color blocking.",
+                visual: "Low-angle dynamic tracking shots in inner-city Maboneng and Rosebank rooftop brutalist structures.",
+                color: "Cool tungsten blues offset with vivid orange and neon green pops",
+                wardrobe: "Puffer jackets, reflective technical nylon, local SA headwear"
+            },
+            luxury: {
+                title: "STREET LUXURY LOOK-BOOK",
+                insight: "Subverting traditional European luxury by centering Joburg street culture and bespoke African tailoring.",
+                visual: "35mm analog film texture, intimate close-ups, architectural symmetry, and editorial posing.",
+                color: "Deep earth tones, emerald greens, warm bronze accents",
+                wardrobe: "Tailored suits with streetwear sneakers, metallic hardware, layered textures"
+            },
+            integrated: {
+                title: "CULTURE X COMMERCE CROSSOVER",
+                insight: "Merging culinary pop-culture with high fashion beauty to create viral digital-first moments across SA.",
+                visual: "Vibrant saturated colors, macro speed-ramped camera motion, bold graphic typography overlays.",
+                color: "High-contrast neon primary colors, vivid saturation, crisp whites",
+                wardrobe: "Avant-garde streetwear, branded accessories, graphic footwear"
+            },
+            agency: {
+                title: "R2M AGENCY PITCH DECK (STUDIO 88 BRIEF)",
+                insight: "Capture the youth holiday spending momentum through an energetic, multi-region music and fashion anthem.",
+                visual: "Cinematic broadcast look, anamorphic lens flares, rapid rhythmic editing matched to Amapiano beats.",
+                color: "Rich golden hour sun flares, warm shadows, vibrant street lighting at dusk",
+                wardrobe: "Seasonal drop apparel, exclusive sneaker releases, statement outerwear"
+            }
+        };
+
+        function loadBriefTemplate(key) {
+            const template = briefTemplates[key];
+            if (!template) return;
+
+            document.getElementById('prevTitle').innerText = template.title;
+            document.getElementById('prevInsight').innerText = `"${template.insight}"`;
+            document.getElementById('prevVisual').innerText = template.visual;
+            document.getElementById('prevColor').innerText = template.color;
+            document.getElementById('prevWardrobe').innerText = template.wardrobe;
+
+            document.getElementById('treatInsight').value = template.insight;
+            document.getElementById('treatVisual').value = template.visual;
+            document.getElementById('treatColor').value = template.color;
+            document.getElementById('treatWardrobe').value = template.wardrobe;
+        }
+
+        function setupTreatmentLiveInputs() {
+            const bindInput = (inputId, prevId, prefix = '', suffix = '') => {
+                const input = document.getElementById(inputId);
+                const prev = document.getElementById(prevId);
+                if (input && prev) {
+                    input.addEventListener('input', () => {
+                        prev.innerText = prefix + input.value + suffix;
+                    });
+                }
+            };
+            bindInput('treatInsight', 'prevInsight', '"', '"');
+            bindInput('treatVisual', 'prevVisual');
+            bindInput('treatColor', 'prevColor');
+            bindInput('treatWardrobe', 'prevWardrobe');
+        }
+
+        function exportTreatmentDeck() {
+            const title = document.getElementById('prevTitle').innerText;
+            const insight = document.getElementById('prevInsight').innerText;
+            const visual = document.getElementById('prevVisual').innerText;
+            const color = document.getElementById('prevColor').innerText;
+            const wardrobe = document.getElementById('prevWardrobe').innerText;
+
+            const deckContent = `=== DIRECTORS TREATMENT DECK ===
+Title: ${title}
+Prepared by: Creative Director Candidate
+
+01. CULTURAL INSIGHT & STRATEGIC HOOK
+${insight}
+
+02. CINEMATIC & VISUAL AESTHETIC
+${visual}
+
+03. COLOR PALETTE NODE
+${color}
+
+04. WARDROBE DIRECTION
+${wardrobe}
+================================`;
+
+            const tempTextArea = document.createElement('textarea');
+            tempTextArea.value = deckContent;
+            document.body.appendChild(tempTextArea);
+            tempTextArea.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempTextArea);
+            toast("Treatment deck copied to clipboard!");
+        }
+
+        /* Radar Charts Initialization */
+        function initCharts() {
+            const ctx1 = document.getElementById('skillRadarChart').getContext('2d');
+            const ctx2 = document.getElementById('skillMatrixRadar').getContext('2d');
+
+            const isDark = document.documentElement.classList.contains('dark');
+
+            const radarData = {
+                labels: ['Strategy', 'Leadership', 'SA Culture', 'Color Grade', 'Visual Story'],
+                datasets: [{
+                    label: 'Competency Level (1-10)',
+                    data: [
+                        appState.skills.skill1,
+                        appState.skills.skill2,
+                        appState.skills.skill3,
+                        appState.skills.skill4,
+                        appState.skills.skill5
+                    ],
+                    backgroundColor: isDark ? 'rgba(133, 189, 191, 0.25)' : 'rgba(87, 115, 122, 0.25)',
+                    borderColor: isDark ? '#85bdbf' : '#57737a',
+                    pointBackgroundColor: isDark ? '#c2fcf7' : '#040f0f',
+                    borderWidth: 2
+                }]
+            };
+
+            const chartOptions = {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    r: {
+                        angleLines: { color: isDark ? 'rgba(201, 251, 255, 0.15)' : 'rgba(87, 115, 122, 0.2)' },
+                        grid: { color: isDark ? 'rgba(201, 251, 255, 0.1)' : 'rgba(87, 115, 122, 0.15)' },
+                        pointLabels: { color: isDark ? '#85bdbf' : '#57737a', font: { size: 10 } },
+                        ticks: { display: false, stepSize: 2, backdropColor: 'transparent' },
+                        suggestedMin: 0,
+                        suggestedMax: 10
+                    }
+                },
+                plugins: {
+                    legend: { display: false }
+                }
+            };
+
+            radarChartInstance = new Chart(ctx1, { type: 'radar', data: radarData, options: chartOptions });
+            matrixRadarInstance = new Chart(ctx2, { type: 'radar', data: radarData, options: chartOptions });
+        }
+
+        function updateCharts() {
+            if (!radarChartInstance || !matrixRadarInstance) return;
+            const isDark = document.documentElement.classList.contains('dark');
+
+            const newData = [
+                appState.skills.skill1,
+                appState.skills.skill2,
+                appState.skills.skill3,
+                appState.skills.skill4,
+                appState.skills.skill5
+            ];
+
+            const gridColor = isDark ? 'rgba(201, 251, 255, 0.15)' : 'rgba(87, 115, 122, 0.2)';
+            const labelColor = isDark ? '#85bdbf' : '#57737a';
+            const bgColor = isDark ? 'rgba(133, 189, 191, 0.25)' : 'rgba(87, 115, 122, 0.25)';
+            const borderColor = isDark ? '#85bdbf' : '#57737a';
+            const pointColor = isDark ? '#c2fcf7' : '#040f0f';
+
+            [radarChartInstance, matrixRadarInstance].forEach(chart => {
+                chart.data.datasets[0].data = newData;
+                chart.data.datasets[0].backgroundColor = bgColor;
+                chart.data.datasets[0].borderColor = borderColor;
+                chart.data.datasets[0].pointBackgroundColor = pointColor;
+                chart.options.scales.r.angleLines.color = gridColor;
+                chart.options.scales.r.grid.color = gridColor;
+                chart.options.scales.r.pointLabels.color = labelColor;
+                chart.update();
+            });
+        }
+
+        /* Toast Helper */
+        function toast(msg) {
+            const t = document.createElement('div');
+            t.className = "fixed bottom-5 right-5 bg-brand-500 text-[#C9FBFF] font-medium text-xs px-4 py-2.5 rounded-xl border border-brand-400/40 shadow-2xl z-50 transition-all transform translate-y-0";
+            t.innerText = msg;
+            document.body.appendChild(t);
+            setTimeout(() => {
+                t.style.opacity = '0';
+                setTimeout(() => t.remove(), 300);
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
